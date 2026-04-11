@@ -20,7 +20,7 @@ As urban development continues to expand, waste generation has increased signifi
 
 Sustainable waste management helps reduce greenhouse gas emissions, conserve natural resources, and promote a cleaner living environment. By prioritizing recycling and reuse, these services contribute to a circular economy where materials are continuously repurposed rather than discarded.
 
-In addition, environmentally responsible disposal practices help communities maintain cleaner neighborhoods and healthier ecosystems. [_**Call Now**_](tel:209-817-1732) to contribute to a cleaner, greener environment.
+In addition, environmentally responsible disposal practices help communities maintain cleaner neighborhoods and healthier ecosystems. Call Now to contribute to a cleaner, greener environment.
 
 **How Eco-Friendly Junk Removal Works**
 
