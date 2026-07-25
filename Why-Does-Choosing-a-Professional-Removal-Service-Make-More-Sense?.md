@@ -10,7 +10,7 @@ What else? The old items can be donated, recycled, and disposed of responsibly b
 
 Removing your office furniture is indeed a challenging task, especially when you are dealing with large desks, chairs, filing cabinets, and more bulky items. If you are planning to move to a new office and plan a renovation, it is very crucial to clear the old furniture. Well, it needs to be done with careful planning and effort.
 
-With a professional service, the entire process will be handled efficiently and responsibly. Also, it becomes easier, faster, and more eco-friendly with an environmentally conscious solution. [Contact](mailto:chepsjunkremovaltreeservice@gmail.com) a professional team today for a hassle-free furniture removal experience. 
+With a professional service, the entire process will be handled efficiently and responsibly. Also, it becomes easier, faster, and more eco-friendly with an environmentally conscious solution. [_**Contact**_](mailto:chepsjunkremovaltreeservice@gmail.com) a professional team today for a hassle-free furniture removal experience. 
 
 **Reasons to Choose Professional Office Furniture Removal**
 
