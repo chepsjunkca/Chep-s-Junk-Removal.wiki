@@ -1,7 +1,6 @@
 Construction projects can change the look of your home or business space, but they can also create large amounts of unwanted [_**Construction Debris Manteca**_](https://cheps-junk.com/area/junk-removal-manteca-ca/). Managing the mess can become overwhelming and time-consuming without the right tools and equipment. Fortunately, you can always rely on professional debris removal to help clear the job site. 
 
-[![alt](https://cheps-junk.com/wp-content/uploads/2025/11/Junk_Removal_Manteca_06.jpg)
-
+![alt](https://cheps-junk.com/wp-content/uploads/2025/11/Junk_Removal_Manteca_06.jpg)
 
 **1. Improved Job Site Safety**
 
