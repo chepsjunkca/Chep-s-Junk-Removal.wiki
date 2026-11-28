@@ -20,7 +20,7 @@ Choosing professional junk removal in Acampo CA makes life easier. You get:
 
 **What is Same Day Junk Removal Acampo CA?**
 
-Life is unpredictable. Maybe you’re moving out, hosting an event, or just had a last-minute spring cleaning burst. That’s where same day junk removal Acampo CA comes in. With just a phone call, you can have a team at your door, ready to clear your unwanted stuff on the very same day. [Contact Us](https://cheps-junk.com/contact-us/) local junk removal service to check availability and arrange your pickup.
+Life is unpredictable. Maybe you’re moving out, hosting an event, or just had a last-minute spring cleaning burst. That’s where same day junk removal Acampo CA comes in. With just a phone call, you can have a team at your door, ready to clear your unwanted stuff on the very same day. [_**Contact Us**_](https://cheps-junk.com/contact-us/) local junk removal service to check availability and arrange your pickup.
 
 Here’s how it works:
 
